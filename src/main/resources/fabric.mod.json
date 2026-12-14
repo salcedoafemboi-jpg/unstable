@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "unstable",
+  "version": "${version}",
+  "name": "Unstable Relics",
+  "description": "A survival-craftable collection of Unstable-inspired display relics and contraption keepsakes. All entries are non-combat collectibles.",
+  "authors": [
+    "Unstable Relics"
+  ],
+  "contact": {
+    "sources": "https://fabricmc.net/"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/unstable/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      {
+        "value": "unstable.Unstable",
+        "adapter": "kotlin"
+      }
+    ],
+    "client": [
+      {
+        "value": "unstable.client.UnstableClient",
+        "adapter": "kotlin"
+      }
+    ],
+    "fabric-datagen": [
+      {
+        "value": "unstable.client.UnstableDataGenerator",
+        "adapter": "kotlin"
+      }
+    ]
+  },
+  "mixins": [
+    "unstable.mixins.json",
+    {
+      "config": "unstable.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*"
+  }
+}

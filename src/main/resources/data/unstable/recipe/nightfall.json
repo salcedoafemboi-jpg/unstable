@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "BCB",
+    " D "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "B": {
+      "item": "minecraft:iron_nugget"
+    },
+    "C": {
+      "item": "unstable:unstable_alloy"
+    },
+    "D": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "result": {
+    "id": "unstable:nightfall",
+    "count": 1
+  }
+}
